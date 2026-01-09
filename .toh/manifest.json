@@ -1,0 +1,17 @@
+{
+  "version": "1.7.0",
+  "installedAt": "2025-12-28T06:16:00.640Z",
+  "targetDir": "/Users/mac12345612ak/Desktop/Projects/incentivevietnam.in.th",
+  "ides": [
+    "claude",
+    "cursor",
+    "gemini"
+  ],
+  "components": {
+    "skills": true,
+    "agents": true,
+    "commands": true,
+    "templates": true,
+    "memory": true
+  }
+}
